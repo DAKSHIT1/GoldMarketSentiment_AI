@@ -1,10 +1,18 @@
 {
   "closed_trades": [],
-  "last_processed": "2026-12-21 18:00",
-  "paper_trade": null,
+  "last_processed": "2026-12-22 18:00",
+  "paper_trade": {
+    "entry_close": 3625.50545,
+    "entry_session": "2026-12-22 18:00",
+    "hold": 10,
+    "rule": "EMA_falling_DXY_falling_LONG"
+  },
   "sent": {
     "armed:v1": {
       "sent_at": "2026-11-20T11:51:50+00:00"
+    },
+    "open:2026-12-22 18:00": {
+      "sent_at": "2026-12-24T09:11:11+00:00"
     }
   }
 }
